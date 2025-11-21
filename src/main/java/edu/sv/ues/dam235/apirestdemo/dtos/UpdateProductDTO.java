@@ -7,8 +7,6 @@ import lombok.NoArgsConstructor;
 @Data
 @NoArgsConstructor
 @AllArgsConstructor
-public class ProductsDTO {
-    private Integer code;
+public class UpdateProductDTO {
     private String name;
-    private boolean status;
 }

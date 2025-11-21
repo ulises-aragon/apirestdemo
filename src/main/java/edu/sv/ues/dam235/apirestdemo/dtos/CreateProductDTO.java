@@ -9,5 +9,4 @@ import lombok.NoArgsConstructor;
 @AllArgsConstructor
 public class CreateProductDTO {
     private String name;
-    private boolean status;
 }
